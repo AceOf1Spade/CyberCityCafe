@@ -1,0 +1,839 @@
+<!--
+  ♠ Built by Spade / AceOfEntertainment
+
+  You checked the source. I respect that.
+  Enjoy looking around.
+
+  — Spade
+-->
+  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta name="theme-color" content="#090a10">
+
+  <meta
+    name="description"
+    content="Cyber City Cafe in San Antonio. Explore the cafe, view the menu, find live events, and get directions."
+  >
+
+  <title>Cyber City Cafe | San Antonio</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- Reusable arrow icon -->
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="0"
+    height="0"
+    aria-hidden="true"
+    style="position: absolute; overflow: hidden;"
+  >
+    <defs>
+      <symbol id="arrow-icon" viewBox="0 0 20 20">
+        <path
+          d="M4 16L16 4M4 4h12v12"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.4"
+        />
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="terminal">
+
+    <!-- LEFT NAVIGATION -->
+    <aside class="rail">
+
+      <a
+        href="#city"
+        class="identity"
+        aria-label="Cyber City Cafe home"
+      >
+        <img
+          src="assets/logo.jpg"
+          alt="Cyber City Cafe logo"
+        >
+
+        <span>
+          CYBER<br>
+          CITY <em>CAFE</em>
+        </span>
+      </a>
+
+      <p class="rail-caption">
+        COFFEE &amp; LIVE MUSIC<br>
+        SAN ANTONIO, TEXAS
+      </p>
+
+      <div class="rail-rule"></div>
+
+      <p class="nav-label">EXPLORE</p>
+
+      <nav
+        class="destinations"
+        role="tablist"
+        aria-label="Explore Cyber City Cafe"
+      >
+
+        <!-- City tab -->
+        <button
+          type="button"
+          id="tab-city"
+          class="destination active"
+          role="tab"
+          aria-selected="true"
+          aria-controls="city"
+          data-screen="city"
+        >
+          <span class="nav-number">01</span>
+
+          <span>
+            THE CAFE
+            <small>Take a look around</small>
+          </span>
+
+          <b>
+            <svg width="13" height="13" aria-hidden="true">
+              <use href="#arrow-icon"></use>
+            </svg>
+          </b>
+        </button>
+
+        <!-- Coffee tab -->
+        <button
+          type="button"
+          id="tab-coffee"
+          class="destination"
+          role="tab"
+          aria-selected="false"
+          aria-controls="coffee"
+          tabindex="-1"
+          data-screen="coffee"
+        >
+          <span class="nav-number">02</span>
+
+          <span>
+            MENU
+            <small>Coffee and online ordering</small>
+          </span>
+
+          <b>
+            <svg width="13" height="13" aria-hidden="true">
+              <use href="#arrow-icon"></use>
+            </svg>
+          </b>
+        </button>
+
+        <!-- Events tab -->
+        <button
+          type="button"
+          id="tab-music"
+          class="destination"
+          role="tab"
+          aria-selected="false"
+          aria-controls="music"
+          tabindex="-1"
+          data-screen="music"
+        >
+          <span class="nav-number">03</span>
+
+          <span>
+            EVENTS
+            <small>Live music at the cafe</small>
+          </span>
+
+          <b>
+            <svg width="13" height="13" aria-hidden="true">
+              <use href="#arrow-icon"></use>
+            </svg>
+          </b>
+        </button>
+
+        <!-- Visit tab -->
+        <button
+          type="button"
+          id="tab-visit"
+          class="destination"
+          role="tab"
+          aria-selected="false"
+          aria-controls="visit"
+          tabindex="-1"
+          data-screen="visit"
+        >
+          <span class="nav-number">04</span>
+
+          <span>
+            VISIT
+            <small>Hours and directions</small>
+          </span>
+
+          <b>
+            <svg width="13" height="13" aria-hidden="true">
+              <use href="#arrow-icon"></use>
+            </svg>
+          </b>
+        </button>
+
+      </nav>
+
+      <div class="rail-bottom">
+
+        <div class="asterisk" aria-hidden="true">
+          <svg
+            width="48"
+            height="48"
+            viewBox="0 0 48 48"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M24 1v46M1 24h46M8 8l32 32M8 40L40 8"/>
+          </svg>
+        </div>
+
+        <p>
+          CYBER CITY CAFE<br>
+          SAN ANTONIO, TX
+        </p>
+
+        <a
+          href="https://www.instagram.com/cybercitycafesatx/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          INSTAGRAM ↗
+        </a>
+
+      </div>
+    </aside>
+
+    <!-- MAIN WORKSPACE -->
+    <main class="workspace">
+
+      <!-- TOP BAR -->
+      <div class="topline">
+
+        <span class="terminal-title">
+          CYBER CITY <b>/</b> CAFE
+        </span>
+
+        <span class="time">
+          <i aria-hidden="true"></i>
+          <span id="clock">SAN ANTONIO, TX</span>
+        </span>
+
+      </div>
+
+      <div class="workspace-body">
+        <div class="screen-container">
+
+          <!-- SCREEN 01: THE CAFE -->
+          <section
+            id="city"
+            class="screen active"
+            role="tabpanel"
+            aria-labelledby="tab-city"
+          >
+
+            <div class="screen-heading">
+
+              <div>
+                <p class="eyebrow">EXPLORE THE CAFE</p>
+
+                <h1>
+                  Cyber City<br>
+                  Cafe.
+                </h1>
+              </div>
+
+              <span class="screen-index">
+                01<span>/ 04</span>
+              </span>
+
+            </div>
+
+            <!-- Interactive city image -->
+            <div class="city-window">
+
+              <img
+                class="city-image"
+                src="assets/cyber-city.jpg"
+                alt="Illustrated cyberpunk city used as an interactive cafe navigation concept"
+                fetchpriority="high"
+              >
+
+              <div class="viewport-top">
+                <span>
+                  <i aria-hidden="true"></i>
+                  EXPLORE
+                </span>
+
+                <span>CONCEPT IMAGE</span>
+              </div>
+
+              <div
+                class="sight sight-a"
+                aria-hidden="true"
+              ></div>
+
+              <div
+                class="sight sight-b"
+                aria-hidden="true"
+              ></div>
+
+              <!-- Menu hotspot -->
+              <button
+                type="button"
+                class="hotspot coffee-hotspot"
+                data-screen="coffee"
+              >
+                <span class="hotspot-icon" aria-hidden="true">
+                  ☕
+                </span>
+
+                <span>
+                  COFFEE BAR
+                  <small>MENU &amp; ORDERING</small>
+                </span>
+
+                <b>
+                  <svg width="13" height="13" aria-hidden="true">
+                    <use href="#arrow-icon"></use>
+                  </svg>
+                </b>
+              </button>
+
+              <!-- Events hotspot -->
+              <button
+                type="button"
+                class="hotspot music-hotspot"
+                data-screen="music"
+              >
+                <span class="hotspot-icon" aria-hidden="true">
+                  ♫
+                </span>
+
+                <span>
+                  LIVE MUSIC
+                  <small>EVENTS AT THE CAFE</small>
+                </span>
+
+                <b>
+                  <svg width="13" height="13" aria-hidden="true">
+                    <use href="#arrow-icon"></use>
+                  </svg>
+                </b>
+              </button>
+
+              <!-- Directions hotspot -->
+              <button
+                type="button"
+                class="location-hotspot"
+                data-screen="visit"
+              >
+                <span aria-hidden="true">⌖</span>
+                HOURS &amp; DIRECTIONS ↗
+              </button>
+
+              <span class="view-caption">
+                ILLUSTRATIVE CONCEPT — NOT A PHOTO OF THE CAFE
+              </span>
+
+            </div>
+
+            <div class="city-caption">
+
+              <p>
+                Underground coffee &amp; neon lights.<br>
+                1519 W Hildebrand Ave, San Antonio.
+              </p>
+
+              <span>
+                SELECT A MARKER<br>
+                TO VIEW MORE
+
+                <b>
+                  <svg width="13" height="13" aria-hidden="true">
+                    <use href="#arrow-icon"></use>
+                  </svg>
+                </b>
+              </span>
+
+            </div>
+          </section>
+
+          <!-- SCREEN 02: MENU -->
+          <section
+            id="coffee"
+            class="screen"
+            role="tabpanel"
+            aria-labelledby="tab-coffee"
+            hidden
+          >
+
+            <div class="screen-heading">
+
+              <div>
+                <p class="eyebrow">MENU / 02</p>
+
+                <h1>
+                  Coffee &amp;<br>
+                  drinks.
+                </h1>
+              </div>
+
+              <span class="screen-index">
+                02<span>/ 04</span>
+              </span>
+
+            </div>
+
+            <div class="coffee-console">
+
+              <div class="coffee-console-top">
+                <span>CYBER CITY CAFE</span>
+                <span>MENU &amp; ONLINE ORDERING</span>
+              </div>
+
+              <!-- Espresso -->
+              <a
+                class="menu-item"
+                href="https://cyber-city-cafe-san-antonio.cloveronline.com/menu/all"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="item-index">01</span>
+
+                <div>
+                  <h2>ESPRESSO</h2>
+
+                  <p>
+                    View espresso drinks and available options
+                    on the full menu.
+                  </p>
+                </div>
+
+                <span class="coffee-icon" aria-hidden="true">
+                  ☕
+                </span>
+
+                <b>
+                  <svg width="13" height="13" aria-hidden="true">
+                    <use href="#arrow-icon"></use>
+                  </svg>
+                </b>
+              </a>
+
+              <!-- Cold brew -->
+              <a
+                class="menu-item"
+                href="https://cyber-city-cafe-san-antonio.cloveronline.com/menu/all"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="item-index">02</span>
+
+                <div>
+                  <h2>COLD BREW</h2>
+
+                  <p>
+                    Check the full menu for cold brew options
+                    and current availability.
+                  </p>
+                </div>
+
+                <span class="coffee-icon" aria-hidden="true">
+                  ❋
+                </span>
+
+                <b>
+                  <svg width="13" height="13" aria-hidden="true">
+                    <use href="#arrow-icon"></use>
+                  </svg>
+                </b>
+              </a>
+
+              <div class="menu-access">
+
+                <p>
+                  View the full menu
+
+                  <small>
+                    Current drinks, options, and prices are
+                    listed on Clover.
+                  </small>
+                </p>
+
+                <a
+                  class="primary"
+                  href="https://cyber-city-cafe-san-antonio.cloveronline.com/menu/all"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  ORDER ONLINE
+                  <span aria-hidden="true">↗</span>
+                </a>
+
+              </div>
+            </div>
+
+            <p class="screen-note">
+              ONLINE ORDERING OPENS IN CLOVER
+            </p>
+
+          </section>
+
+          <!-- SCREEN 03: EVENTS -->
+          <section
+            id="music"
+            class="screen"
+            role="tabpanel"
+            aria-labelledby="tab-music"
+            hidden
+          >
+
+            <div class="screen-heading">
+
+              <div>
+                <p class="eyebrow">EVENTS / 03</p>
+
+                <h1>
+                  Live music<br>
+                  &amp; events.
+                </h1>
+              </div>
+
+              <span class="screen-index">
+                03<span>/ 04</span>
+              </span>
+
+            </div>
+
+            <!-- Past event -->
+            <article class="show-console">
+
+              <div class="show-image">
+
+                <img
+                  src="assets/show.jpg"
+                  alt="Past event flyer for CNMN at Cyber City Cafe on November 28, 2026"
+                  loading="lazy"
+                >
+
+                <span>PAST EVENT / NOVEMBER 28, 2026</span>
+
+              </div>
+
+              <div class="show-copy">
+
+                <span class="event-tag">PAST EVENT</span>
+
+                <h2>CNMN</h2>
+
+                <p class="show-subtitle">
+                  LIVE AT CYBER CITY CAFE
+                </p>
+
+                <dl>
+
+                  <div>
+                    <dt>DATE</dt>
+                    <dd>NOV 28</dd>
+                  </div>
+
+                  <div>
+                    <dt>YEAR</dt>
+                    <dd>2026</dd>
+                  </div>
+
+                  <div>
+                    <dt>START</dt>
+                    <dd>7 PM</dd>
+                  </div>
+
+                </dl>
+
+                <p class="show-description">
+                  A live band show featuring CNMN and an
+                  opening DJ set of alt and indie covers.
+                  This event has ended.
+                </p>
+
+                <a
+                  class="primary"
+                  href="https://www.instagram.com/cybercitycafesatx/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  EVENT UPDATES
+                  <span aria-hidden="true">↗</span>
+                </a>
+
+              </div>
+            </article>
+
+            <div class="screen-footnote">
+
+              <span>
+                CHECK INSTAGRAM FOR UPCOMING EVENTS
+              </span>
+
+              <a
+                href="https://www.instagram.com/cybercitycafesatx/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                VIEW INSTAGRAM ↗
+              </a>
+
+            </div>
+          </section>
+
+          <!-- SCREEN 04: VISIT -->
+          <section
+            id="visit"
+            class="screen"
+            role="tabpanel"
+            aria-labelledby="tab-visit"
+            hidden
+          >
+
+            <div class="screen-heading">
+
+              <div>
+                <p class="eyebrow">VISIT / 04</p>
+
+                <h1>
+                  Hours &amp;<br>
+                  directions.
+                </h1>
+              </div>
+
+              <span class="screen-index">
+                04<span>/ 04</span>
+              </span>
+
+            </div>
+
+            <div class="visit-console">
+
+              <div class="address-display">
+
+                <div class="locator-art" aria-hidden="true">
+                  <div class="locator-ring r1"></div>
+                  <div class="locator-ring r2"></div>
+                  <div class="locator-ring r3"></div>
+                  <span>⌖</span>
+                </div>
+
+                <p class="eyebrow">SAN ANTONIO, TEXAS</p>
+
+                <h2>
+                  1519 W<br>
+                  HILDEBRAND AVE
+                </h2>
+
+                <p>San Antonio, TX 78201</p>
+
+                <a
+                  class="primary"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Cyber+City+Cafe+1519+W+Hildebrand+Ave+San+Antonio+TX+78201"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GET DIRECTIONS
+                  <span aria-hidden="true">↗</span>
+                </a>
+
+              </div>
+
+              <div class="visit-hours">
+
+                <span class="eyebrow">REGULAR CAFE HOURS</span>
+
+                <div>
+                  <span>MON — FRI</span>
+                  <strong>6AM – 8PM</strong>
+                </div>
+
+                <div>
+                  <span>SAT — SUN</span>
+                  <strong>7AM – 8PM</strong>
+                </div>
+
+                <p>
+                  Event and holiday hours may vary.
+                  Check Instagram for updates.
+                </p>
+
+                <a
+                  href="https://www.instagram.com/cybercitycafesatx/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  @cybercitycafesatx ↗
+                </a>
+
+              </div>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- RIGHT NOTICEBOARD -->
+        <aside class="utility">
+
+          <div class="utility-heading">
+            <span>CAFE INFORMATION</span>
+            <b aria-hidden="true">+</b>
+          </div>
+
+          <!-- Today's regular hours -->
+          <div class="today">
+
+            <p class="eyebrow">REGULAR HOURS</p>
+
+            <span class="today-day" id="weekday">TODAY</span>
+
+            <strong id="today-hours">6AM – 8PM</strong>
+
+            <span class="today-note">
+              Event and holiday hours may vary.
+            </span>
+
+            <button
+              type="button"
+              class="text-button"
+              data-screen="visit"
+            >
+              ALL HOURS &amp; DIRECTIONS ↗
+            </button>
+
+          </div>
+
+          <!-- Ordering link -->
+          <a
+            class="order-ticket"
+            href="https://cyber-city-cafe-san-antonio.cloveronline.com/menu/all"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+
+            <span>MENU &amp; ORDERING</span>
+
+            <strong>
+              ORDER<br>
+              ONLINE.
+            </strong>
+
+            <div>
+              VIEW CLOVER MENU
+
+              <b>
+                <svg width="13" height="13" aria-hidden="true">
+                  <use href="#arrow-icon"></use>
+                </svg>
+              </b>
+            </div>
+
+          </a>
+
+          <!-- Past event shortcut -->
+          <button
+            type="button"
+            class="show-ticket"
+            data-screen="music"
+          >
+
+            <span class="eyebrow">PAST EVENT</span>
+
+            <div class="date-block">
+
+              <b>28</b>
+
+              <span>
+                NOV<br>
+                2026
+              </span>
+
+            </div>
+
+            <h3>
+              CNMN<br>
+              LIVE SHOW
+            </h3>
+
+            <span>LIVE BAND + OPENING DJ</span>
+
+            <div class="ticket-end">
+              VIEW EVENT
+
+              <b>
+                <svg width="13" height="13" aria-hidden="true">
+                  <use href="#arrow-icon"></use>
+                </svg>
+              </b>
+            </div>
+
+          </button>
+
+          <!-- Instagram link -->
+          <a
+            class="social-link"
+            href="https://www.instagram.com/cybercitycafesatx/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+
+            <span>
+              FOLLOW THE CAFE
+              <small>@cybercitycafesatx</small>
+            </span>
+
+            <b>
+              <svg width="13" height="13" aria-hidden="true">
+                <use href="#arrow-icon"></use>
+              </svg>
+            </b>
+
+          </a>
+
+        </aside>
+      </div>
+
+      <!-- BOTTOM STATUS -->
+      <footer>
+
+        <span class="footer-index">
+          VIEWING
+          <b id="where">01 / THE CAFE</b>
+        </span>
+
+        <span>
+          UNOFFICIAL WEBSITE CONCEPT
+          <i aria-hidden="true"></i>
+          ACEOFENTERTAINMENT
+        </span>
+
+        <span class="footer-symbol" aria-hidden="true">
+          ✳
+        </span>
+
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
